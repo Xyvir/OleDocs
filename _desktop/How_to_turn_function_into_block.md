@@ -1,7 +1,7 @@
 ---
 layout : default
 title: How to turn function into block
-parent: users
+parent: Users
 ---
 
 | How to turn function into block ||
@@ -64,4 +64,5 @@ parent: users
 | Now we can go back to our original top-level diagram and insert our adjusted block, and remove the old one. |![](How_to_turn_function_into_block-img/28-How_to_turn_function_into_block.png)|
 | #29 ||
 | You have succesfully turned your individual block diagram design into it's own custom symbol block! |![](How_to_turn_function_into_block-img/29-How_to_turn_function_into_block.png)|
+
 
